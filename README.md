@@ -198,7 +198,7 @@ Prevents system abuse by detecting:
 | Frontend | React / Next.js |
 | Backend | Node.js / FastAPI |
 | Database | PostgreSQL |
-| AI Models | Python |
+| AI Models | Random Forest,Regression Model,Anomaly Detection |
 | APIs | Weather API, Traffic API |
 | Payments | Razorpay Sandbox |
 
